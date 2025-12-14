@@ -1,0 +1,6 @@
+tinygo flash -target=wioterminal -monitor
+Connected to COM5. Press Ctrl-C to exit.
+1552001 us
+1552734 us
+1553100 us
+1553344 us

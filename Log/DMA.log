@@ -1,0 +1,6 @@
+tinygo flash -target=wioterminal -monitor
+Connected to COM5. Press Ctrl-C to exit.
+227050 us
+227172 us
+227172 us
+227294 us
